@@ -1,6 +1,6 @@
 ﻿# TerminalMonkey
 
-A lightweight Windows desktop app for Codex chats and PowerShell terminals.
+A lightweight Monkey Terminal
 
 **[Download TerminalMonkey.exe](https://github.com/coderjadd/TerminalMonkey-Releases/releases/latest/download/TerminalMonkey.exe)** · [Release notes and checksums](https://github.com/coderjadd/TerminalMonkey-Releases/releases/latest)
 
